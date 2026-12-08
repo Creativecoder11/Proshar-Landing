@@ -31,7 +31,7 @@ const Footer = () => {
           </clipPath>
         </defs>
       </svg>,
-      href: '#'
+      href: 'https://www.facebook.com/prosharapp/'
     },
     {
       name: 'Instagram',
@@ -142,6 +142,7 @@ const Footer = () => {
                   <li key={social.name}>
                     <a
                       href={social.href}
+                      {...(social.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                       className="flex items-center gap-3 text-sm md:text-base text-gray-400 hover:text-[#FF5E32] transition-colors duration-200 group"
                     >
                       {social.icon}
