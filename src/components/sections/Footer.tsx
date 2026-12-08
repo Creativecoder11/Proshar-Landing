@@ -1,22 +1,21 @@
-
-
 import Image from 'next/image';
 import { Button } from '../ui/Button';
 
 const Footer = () => {
   const quickLinks = [
     { name: 'Home', href: '/' },
-    { name: 'Features', href: '#features' },
-    { name: 'About Us', href: '#interface' },
-    { name: 'Benefits', href: '#benefits' },
-    { name: 'Testimonials', href: '#testimonials' },
+    { name: 'Features', href: '/#features' },
+    { name: 'About Us', href: '/#interface' },
+    { name: 'Benefits', href: '/#benefits' },
+    { name: 'Testimonials', href: '/#testimonials' },
   ];
 
   const usefulLinks = [
-    { name: 'Partner with Us', href: '#contact' },
-    { name: 'Become a Wholesaler', href: '#contact' },
-    { name: 'Privacy and Policy', href: '#contact' },
-    { name: 'Need Help?', href: '#contact' },
+    { name: 'Partner with Us', href: '/#contact' },
+    { name: 'Become a Wholesaler', href: '/#contact' },
+    { name: 'Privacy Policy', href: '/privacy-policy' },
+    { name: 'Terms and Conditions', href: '/terms-and-conditions' },
+    { name: 'Need Help?', href: '/#contact' },
   ];
 
   const socials = [
@@ -90,13 +89,12 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto py-4 md:py-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 justify-end md:gap-32 mx-4 md:mx-0">
           {/* Logo Section */}
-          <div className="lg:col-span-1">
+          <div className="lg:col-span-1 flex flex-col justify-between gap-4">
             <Image
               src="/assets/logo/Proshar White Logo.svg"
               alt="Proshar Logo"
               width={150}
               height={50}
-              className="mb-4"
             />
           </div>
 
@@ -171,10 +169,10 @@ const Footer = () => {
                 <div>
                   <p className="text-xs md:text-sm text-gray-400 mb-0.5">Have a question?</p>
                   <a
-                    href="tel:310-437-2766"
+                    href="tel:01711472619"
                     className="text-sm md:text-base font-medium hover:text-orange-500 transition-colors"
                   >
-                    310-437-2766
+                    01711472619
                   </a>
                 </div>
               </div>

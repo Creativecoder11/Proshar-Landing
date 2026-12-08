@@ -22,6 +22,10 @@ export const metadata: Metadata = {
   title: 'Proshar - Modern Pharmacy Management Made Simple',
   description:
     'Streamline workflows, enhance patient care, and boost profitability with our intuitive pharmacy management platform.',
+  icons: {
+    icon: '/favicon.png',
+    apple: '/favicon.png',
+  },
   openGraph: {
     title: 'Proshar - Modern Pharmacy Management Made Simple',
     description:
